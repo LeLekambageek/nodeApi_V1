@@ -18,6 +18,6 @@
   "author": "Edou Mthg",
   "license": "ISC",
   "dependencies": {
-    "nodemon": "^3.1.11"
+    "nodemon": "^3.1.14"
   }
 }
